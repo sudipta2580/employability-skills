@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MCQ Examination</title>
+
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/exam.css">
+</head>
+
+<body>
+
+    <main class="home-page">
+
+        <!-- Main Kolkata Scene -->
+        <picture>
+            <source
+                media="(max-width: 700px)"
+                srcset="assets/mobile-home.png"
+            >
+            <img
+                class="home-background"
+                src="assets/sky-base.png"
+                alt="Rainy Kolkata night"
+            >
+        </picture>
+
+        <!-- Real animated sky elements -->
+
+        <img
+            src="assets/moon-overlay.png"
+             class="moon-overlay"
+             alt=""
+             aria-hidden="true"
+        >
+
+        <img
+            src="assets/clouds-overlay.png"
+            class="clouds-overlay"
+            alt=""
+            aria-hidden="true"
+        >
+
+        <!-- Dark cinematic overlay -->
+        <div class="scene-overlay"></div>
+
+        <!-- Animated foliage overlay -->
+        <!-- Animated foliage layers -->
+
+        <!-- Animated foliage -->
+
+        <img
+          src="assets/leaves-overlay.png"
+          class="left-foliage"
+          alt=""
+         aria-hidden="true"
+        >
+
+        <!-- Right-side foliage sections -->
+
+        <img
+           src="assets/right-foliage-upper.png"
+           class="right-foliage right-upper"
+           alt=""
+           aria-hidden="true"
+        >
+
+        <img
+            src="assets/right-foliage-middle.png"
+                class="right-foliage right-middle"
+            alt=""
+            aria-hidden="true"
+        >
+
+        <img
+            src="assets/right-foliage-lower.png"
+            class="right-foliage right-lower"
+            alt=""
+            aria-hidden="true"
+        >   
+
+        <!-- Atmospheric lamp glow -->
+        <div class="lamp-glow-layer" id="lampGlowLayer"></div>
+
+        <!-- Taxi rear light atmosphere -->
+        <div class="taxi-light-layer" id="taxiLightLayer"></div>
+
+        <!-- Moonlight and cloud atmosphere -->
+        <div class="sky-atmosphere" id="skyAtmosphere">
+
+          <div class="moonlight-aura"></div>
+
+         <div class="sky-cloud cloud-one"></div>
+         <div class="sky-cloud cloud-two"></div>
+         <div class="sky-cloud cloud-three"></div>
+
+        </div>
+
+        <!-- Wet road rain impacts -->
+        <div
+            class="road-ripple-layer"
+            id="roadRippleLayer"
+        ></div>
+       
+        <!-- Animation layers -->
+        <div class="animation-layer" id="rainLayer"></div>
+        <div class="animation-layer leaf-drop-layer" id="leafDropLayer"></div>
+
+
+        <!-- Homepage content -->
+        <div class="home-content">
+
+            <h1>Ready to Begin?</h1>
+
+            <p>
+                Test your knowledge. Challenge yourself.
+            </p>
+
+            <button id="startExamBtn">
+                START EXAM
+                <span>→</span>
+            </button>
+
+        </div>
+
+    </main>
+
+<!-- =====================================================
+     EXAM INTERFACE
+===================================================== -->
+
+<section class="exam-page" id="examPage">
+
+    <!-- Exam Header -->
+    <header class="exam-header">
+
+        <div class="exam-section-info">
+            <span class="exam-section-label" id="examSectionLabel">
+                SECTION 1
+            </span>
+
+            <span class="exam-section-title" id="examSectionTitle">
+                Fundamentals
+            </span>
+        </div>
+
+
+        <div class="exam-progress">
+
+            <span id="questionProgress">
+                Question 1 of 10
+            </span>
+
+            <div class="progress-track">
+                <div
+                    class="progress-fill"
+                    id="progressFill"
+                ></div>
+            </div>
+
+        </div>
+
+
+        <button
+            class="exam-exit-button"
+            id="exitExamButton"
+            type="button"
+        >
+            Exit Exam
+        </button>
+
+    </header>
+
+
+    <!-- Question Area -->
+
+    <main class="question-area">
+
+        <div class="question-card">
+
+            <div class="question-number">
+                SECTION <span id="questionNumber">01</span>
+            </div>
+
+
+            <h1
+                class="question-text"
+                id="questionText"
+            >
+                What is the main purpose of an operating system?
+            </h1>
+
+
+            <!-- Options -->
+
+            <div
+                class="options-container"
+                id="optionsContainer"
+            >
+
+                <button
+                    class="answer-option"
+                    type="button"
+                    data-option="A"
+                >
+                    <span class="option-letter">A</span>
+
+                    <span class="option-text">
+                        To manage computer hardware and software resources
+                    </span>
+                </button>
+
+
+                <button
+                    class="answer-option"
+                    type="button"
+                    data-option="B"
+                >
+                    <span class="option-letter">B</span>
+
+                    <span class="option-text">
+                        To create only documents
+                    </span>
+                </button>
+
+
+                <button
+                    class="answer-option"
+                    type="button"
+                    data-option="C"
+                >
+                    <span class="option-letter">C</span>
+
+                    <span class="option-text">
+                        To browse the internet
+                    </span>
+                </button>
+
+
+                <button
+                    class="answer-option"
+                    type="button"
+                    data-option="D"
+                >
+                    <span class="option-letter">D</span>
+
+                    <span class="option-text">
+                        To replace computer hardware
+                    </span>
+                </button>
+
+            </div>
+
+
+            <!-- Explanation -->
+
+            <div
+                class="answer-explanation"
+                id="answerExplanation"
+                hidden
+            >
+
+                <div class="explanation-heading">
+                    <span id="resultIcon">✓</span>
+
+                    <span id="resultTitle">
+                        Correct Answer
+                    </span>
+                </div>
+
+                <p id="explanationText">
+                    An operating system manages hardware resources
+                    and provides services for application programs.
+                </p>
+
+            </div>
+
+
+            <!-- Bottom Navigation -->
+
+            <div class="question-footer">
+
+                <div class="question-status">
+                    <span class="status-dot"></span>
+
+                    <span id="answerStatus">
+                        Select an answer
+                    </span>
+                </div>
+
+
+                <button
+                    class="next-question-button"
+                    id="nextQuestionButton"
+                    type="button"
+                    disabled
+                >
+                    <span>Next</span>
+                    <span class="next-arrow">→</span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+        <!-- =====================================================
+         SCORECARD
+    ====================================================== -->
+
+    <div class="scorecard-view" id="scorecardView">
+
+        <div class="scorecard-card">
+
+            <div class="scorecard-header">
+                <span class="scorecard-kicker">
+                    EXAM COMPLETED
+                </span>
+
+                <h1>
+                    Your Results
+                </h1>
+
+                <p>
+                    Here's how you performed in this examination.
+                </p>
+            </div>
+
+
+            <!-- Score -->
+
+            <div class="scorecard-score">
+
+                <div class="score-percentage">
+                    <span id="scorePercentage">0%</span>
+                </div>
+
+                <div class="score-fraction">
+                    <span id="scoreCorrect">0</span>
+                    <span class="score-divider">/</span>
+                    <span id="scoreTotal">0</span>
+                    <span class="score-label">Correct</span>
+                </div>
+
+            </div>
+
+
+            <!-- Result Statistics -->
+
+            <div class="scorecard-stats">
+
+                <div class="score-stat correct-stat">
+
+                    <span class="stat-icon">✓</span>
+
+                    <div>
+                        <strong id="correctCount">
+                            0
+                        </strong>
+
+                        <span>
+                            Correct
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <div class="score-stat wrong-stat">
+
+                    <span class="stat-icon">✕</span>
+
+                    <div>
+                        <strong id="wrongCount">
+                            0
+                        </strong>
+
+                        <span>
+                            Wrong
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Performance Message -->
+
+            <div
+                class="scorecard-message"
+                id="scorecardMessage"
+            >
+                Keep pushing — you've got this!
+            </div>
+
+
+            <!-- Actions -->
+
+            <div class="scorecard-actions">
+
+                <button
+                    type="button"
+                    class="scorecard-review-button"
+                    id="reviewAnswersButton"
+                >
+                    Review Answers
+                </button>
+
+                <button
+                    type="button"
+                    class="scorecard-restart-button"
+                    id="restartExamButton"
+                >
+                    Start New Exam
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+    
+</section>
+
+<script src="js/question.js"></script>
+<script src="js/home.js"></script>
+<script src="js/sections.js"></script>
+
+</body>
+
+</html>
