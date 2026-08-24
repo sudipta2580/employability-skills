@@ -1,0 +1,1719 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    overflow: hidden;
+    background: #020914;
+}
+
+.home-page {
+    position: relative;
+
+    width: 100%;
+    height: 100vh;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================================
+   KOLKATA IMAGE
+========================================= */
+
+.home-background {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    z-index: 0;
+}
+
+.home-page > picture {
+    position: absolute;
+    inset: 0;
+    display: block;
+}
+
+
+/* =========================================
+   DARK BLUE OVERLAY
+========================================= */
+
+.scene-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(2, 12, 30, 0.15);
+
+    z-index: 1;
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.home-content {
+    position: relative;
+
+    z-index: 10;
+
+    text-align: center;
+
+    color: white;
+}
+
+.home-content h1 {
+    font-family: Arial, sans-serif;
+
+    font-size: clamp(2.5rem, 5vw, 5rem);
+
+    font-weight: 500;
+
+    margin-bottom: 14px;
+
+    text-shadow:
+        0 0 15px rgba(100, 200, 255, 0.8),
+        0 0 35px rgba(50, 140, 255, 0.5);
+}
+
+.home-content p {
+    font-family: Arial, sans-serif;
+
+    font-size: 1.2rem;
+
+    margin-bottom: 32px;
+
+    color: rgba(240, 248, 255, 0.95);
+}
+
+
+/* =========================================
+   START BUTTON
+========================================= */
+
+#startExamBtn {
+    padding: 17px 38px;
+
+    border: 1px solid rgba(100, 210, 255, 0.95);
+
+    border-radius: 999px;
+
+    background: rgba(3, 25, 55, 0.7);
+
+    color: white;
+
+    font-size: 1rem;
+
+    font-weight: 600;
+
+    letter-spacing: 1.5px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 15px rgba(50, 180, 255, 0.6);
+
+    transition: 0.3s ease;
+}
+
+#startExamBtn span {
+    margin-left: 10px;
+
+    display: inline-block;
+
+    transition: 0.3s ease;
+}
+
+#startExamBtn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 25px rgba(50, 190, 255, 0.9);
+}
+
+#startExamBtn:hover span {
+    transform: translateX(6px);
+}
+/* =========================================================
+   RAIN ANIMATION
+========================================================= */
+
+.animation-layer {
+    position: absolute;
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 5;
+}
+
+
+/* Individual rain drop */
+
+.rain-drop {
+    position: absolute;
+
+    top: -60px;
+
+    width: 1px;
+    height: 35px;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(210, 235, 255, 0),
+        rgba(210, 235, 255, 0.55),
+        rgba(210, 235, 255, 0)
+    );
+
+    border-radius: 50%;
+
+    opacity: 0.45;
+
+    animation-name: rainfall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+
+/* Rain movement */
+
+@keyframes rainfall {
+
+    0% {
+        transform: translate3d(0, -60px, 0);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.45;
+    }
+
+    90% {
+        opacity: 0.35;
+    }
+
+    100% {
+        transform: translate3d(-35px, 110vh, 0);
+        opacity: 0;
+    }
+}
+
+/* =========================================================
+   TREE LEAF WATER DROPS
+========================================================= */
+
+.leaf-drop-layer {
+    z-index: 6;
+}
+
+
+/* Individual hanging water droplet */
+
+.leaf-drop {
+    position: absolute;
+
+    width: 5px;
+    height: 8px;
+
+    border-radius: 50% 50% 55% 55%;
+
+    background:
+        radial-gradient(
+            circle at 35% 25%,
+            rgba(255, 255, 255, 0.95),
+            rgba(190, 225, 255, 0.75) 35%,
+            rgba(100, 175, 230, 0.45) 70%,
+            rgba(70, 130, 190, 0.1)
+        );
+
+    box-shadow:
+        0 0 5px rgba(170, 220, 255, 0.35);
+
+    transform-origin: center bottom;
+
+    opacity: 0;
+
+    animation:
+        leafDropFall var(--drop-duration) ease-in
+        var(--drop-delay) infinite;
+}
+
+
+/* Drop falling from leaf */
+
+@keyframes leafDropFall {
+
+    0% {
+        transform:
+            translate3d(0, 0, 0)
+            scale(0.55);
+
+        opacity: 0;
+    }
+
+    8% {
+        opacity: 0.9;
+    }
+
+    18% {
+        transform:
+            translate3d(0, 4px, 0)
+            scale(1);
+    }
+
+    55% {
+        opacity: 0.85;
+    }
+
+    100% {
+        transform:
+            translate3d(
+                var(--fall-x),
+                var(--fall-distance),
+                0
+            )
+            scale(0.65);
+
+        opacity: 0;
+    }
+}
+/* =========================================================
+   LEAF OVERLAY
+========================================================= */
+
+/* =========================================================
+   FOLIAGE OVERLAYS
+========================================================= */
+
+.left-foliage,
+.right-foliage {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center center;
+
+    pointer-events: none;
+    user-select: none;
+
+    z-index: 4;
+}
+
+
+/* ---------------------------------------------------------
+   LEFT FOLIAGE
+--------------------------------------------------------- */
+
+.left-foliage {
+    /* Static for alignment test */
+    transform: translate3d(0, 0, 0);
+}
+
+
+/* ---------------------------------------------------------
+   RIGHT FOLIAGE
+--------------------------------------------------------- */
+
+.right-foliage {
+    /* Static for alignment test */
+    transform: translate3d(0, 0, 0);
+}
+
+/* ---------------------------------------------------------
+   TOP CANOPY
+--------------------------------------------------------- */
+
+.foliage-canopy {
+    clip-path: polygon(
+        0 0,
+        59% 0,
+        59% 27%,
+        48% 32%,
+        35% 31%,
+        20% 36%,
+        0 39%
+    );
+
+    transform-origin: 8% 8%;
+
+    animation: canopySway 6s ease-in-out infinite;
+}
+
+
+/* ---------------------------------------------------------
+   LEFT HANGING BRANCHES
+--------------------------------------------------------- */
+
+.foliage-left {
+    clip-path: polygon(
+        8% 20%,
+        31% 17%,
+        38% 52%,
+        24% 67%,
+        8% 58%
+    );
+
+    transform-origin: 20% 20%;
+
+    animation: leftFoliageSway 5.2s ease-in-out infinite;
+    animation-delay: -1.8s;
+}
+
+
+/* ---------------------------------------------------------
+   CENTER HANGING BRANCHES
+--------------------------------------------------------- */
+
+.foliage-center {
+    clip-path: polygon(
+        27% 10%,
+        49% 8%,
+        57% 43%,
+        40% 59%,
+        29% 48%
+    );
+
+    transform-origin: 38% 12%;
+
+    animation: centerFoliageSway 5.8s ease-in-out infinite;
+    animation-delay: -3.1s;
+}
+
+
+/* ---------------------------------------------------------
+   RIGHT HANGING BRANCHES
+--------------------------------------------------------- */
+
+.foliage-right {
+    clip-path: polygon(
+        43% 5%,
+        61% 4%,
+        61% 46%,
+        48% 52%,
+        42% 35%
+    );
+
+    transform-origin: 48% 10%;
+
+    animation: rightFoliageSway 6.4s ease-in-out infinite;
+    animation-delay: -2.4s;
+}
+
+
+/* =========================================================
+   NATURAL BREEZE
+========================================================= */
+
+@keyframes canopySway {
+
+    0%,
+    100% {
+        transform:
+            rotate(0deg)
+            translate3d(0, 0, 0);
+    }
+
+    35% {
+        transform:
+            rotate(-0.35deg)
+            translate3d(-1px, 1px, 0);
+    }
+
+    70% {
+        transform:
+            rotate(0.45deg)
+            translate3d(1px, 0, 0);
+    }
+}
+
+
+@keyframes leftFoliageSway {
+
+    0%,
+    100% {
+        transform:
+            rotate(0deg)
+            translate3d(0, 0, 0);
+    }
+
+    30% {
+        transform:
+            rotate(0.7deg)
+            translate3d(1px, 1px, 0);
+    }
+
+    65% {
+        transform:
+            rotate(-0.8deg)
+            translate3d(-1px, 0, 0);
+    }
+}
+
+
+@keyframes centerFoliageSway {
+
+    0%,
+    100% {
+        transform:
+            rotate(0deg)
+            translate3d(0, 0, 0);
+    }
+
+    40% {
+        transform:
+            rotate(-0.6deg)
+            translate3d(-1px, 1px, 0);
+    }
+
+    72% {
+        transform:
+            rotate(0.75deg)
+            translate3d(1px, 0, 0);
+    }
+}
+
+
+@keyframes rightFoliageSway {
+
+    0%,
+    100% {
+        transform:
+            rotate(0deg)
+            translate3d(0, 0, 0);
+    }
+
+    32% {
+        transform:
+            rotate(0.5deg)
+            translate3d(1px, 0, 0);
+    }
+
+    68% {
+        transform:
+            rotate(-0.65deg)
+            translate3d(-1px, 1px, 0);
+    }
+}
+
+/* =========================================================
+   NATURAL WIND — FOLIAGE
+========================================================= */
+
+.left-foliage,
+.right-foliage {
+    will-change: transform;
+}
+
+
+/* =========================================================
+   LEFT FOREGROUND FOLIAGE
+========================================================= */
+
+.left-foliage {
+    transform-origin: 18% 5%;
+
+    animation:
+        leftBreeze 5.2s ease-in-out infinite;
+}
+
+
+/* =========================================================
+   RIGHT FOLIAGE — MULTI-LAYER BREEZE
+========================================================= */
+
+.right-foliage {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    pointer-events: none;
+    user-select: none;
+
+    z-index: 4;
+
+    will-change: transform;
+}
+
+
+/* Upper canopy */
+
+.right-upper {
+    transform-origin: 91% 8%;
+
+    animation:
+        rightUpperBreeze 5.8s ease-in-out infinite;
+}
+
+
+/* Middle branches */
+
+.right-middle {
+    transform-origin: 94% 28%;
+
+    animation:
+        rightMiddleBreeze 6.6s ease-in-out infinite;
+
+    animation-delay: -1.7s;
+}
+
+
+/* Lower foliage */
+
+.right-lower {
+    transform-origin: 96% 48%;
+
+    animation:
+        rightLowerBreeze 7.2s ease-in-out infinite;
+
+    animation-delay: -3.2s;
+}
+
+
+/* =========================================================
+   UPPER
+========================================================= */
+
+@keyframes rightUpperBreeze {
+
+    0%, 100% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+    }
+
+    25% {
+        transform: translate3d(1px, 0, 0) rotate(0.28deg);
+    }
+
+    50% {
+        transform: translate3d(-1.5px, 0.5px, 0) rotate(-0.34deg);
+    }
+
+    75% {
+        transform: translate3d(1px, 0, 0) rotate(0.22deg);
+    }
+}
+
+
+/* =========================================================
+   MIDDLE
+========================================================= */
+
+@keyframes rightMiddleBreeze {
+
+    0%, 100% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+    }
+
+    30% {
+        transform: translate3d(-1px, 0.5px, 0) rotate(-0.24deg);
+    }
+
+    55% {
+        transform: translate3d(1.5px, 1px, 0) rotate(0.32deg);
+    }
+
+    80% {
+        transform: translate3d(-1px, 0, 0) rotate(-0.20deg);
+    }
+}
+
+
+/* =========================================================
+   LOWER
+========================================================= */
+
+@keyframes rightLowerBreeze {
+
+    0%, 100% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+    }
+
+    35% {
+        transform: translate3d(1px, 0, 0) rotate(0.20deg);
+    }
+
+    62% {
+        transform: translate3d(-1.5px, 0.5px, 0) rotate(-0.27deg);
+    }
+
+    82% {
+        transform: translate3d(1px, 0, 0) rotate(0.16deg);
+    }
+}
+
+
+/* =========================================================
+   LEFT BREEZE
+========================================================= */
+
+@keyframes leftBreeze {
+
+    0% {
+        transform:
+            translate3d(0, 0, 0)
+            rotate(0deg);
+    }
+
+    18% {
+        transform:
+            translate3d(-3px, 1px, 0)
+            rotate(-0.55deg);
+    }
+
+    38% {
+        transform:
+            translate3d(2px, -1px, 0)
+            rotate(0.65deg);
+    }
+
+    57% {
+        transform:
+            translate3d(-2px, 1px, 0)
+            rotate(-0.45deg);
+    }
+
+    76% {
+        transform:
+            translate3d(3px, 0, 0)
+            rotate(0.55deg);
+    }
+
+    100% {
+        transform:
+            translate3d(0, 0, 0)
+            rotate(0deg);
+    }
+}
+
+
+/* =========================================================
+   RIGHT BREEZE
+========================================================= */
+
+@keyframes rightBreeze {
+
+    0% {
+        transform:
+            translate3d(0, 0, 0)
+            rotate(0deg);
+    }
+
+    20% {
+        transform:
+            translate3d(2px, 0, 0)
+            rotate(0.45deg);
+    }
+
+    42% {
+        transform:
+            translate3d(-3px, 1px, 0)
+            rotate(-0.65deg);
+    }
+
+    63% {
+        transform:
+            translate3d(2px, -1px, 0)
+            rotate(0.55deg);
+    }
+
+    82% {
+        transform:
+            translate3d(-2px, 0, 0)
+            rotate(-0.4deg);
+    }
+
+    100% {
+        transform:
+            translate3d(0, 0, 0)
+            rotate(0deg);
+    }
+}
+
+/* =========================================================
+   STREET LAMP ATMOSPHERE
+========================================================= */
+
+.lamp-glow-layer {
+    position: absolute;
+    inset: 0;
+
+    z-index: 3;
+
+    pointer-events: none;
+    overflow: hidden;
+}
+
+
+/* ---------------------------------------------------------
+   INDIVIDUAL LAMP GLOW
+--------------------------------------------------------- */
+
+.lamp-glow {
+    position: absolute;
+
+    width: 100px;
+    height: 100px;
+
+    border-radius: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 238, 175, 0.62) 0%,
+            rgba(255, 214, 120, 0.42) 18%,
+            rgba(255, 190, 85, 0.22) 38%,
+            rgba(255, 170, 65, 0.08) 58%,
+            rgba(255, 150, 40, 0) 75%
+        );
+
+    filter: blur(3px);
+
+    opacity: 0.8;
+
+    will-change: transform, opacity;
+
+    animation:
+        lampFlicker
+        var(--lamp-speed)
+        ease-in-out
+        var(--lamp-delay)
+        infinite;
+}
+
+
+/* =========================================================
+   NOTICEABLE BUT NATURAL FLICKER
+========================================================= */
+
+@keyframes lampFlicker {
+
+    0% {
+        opacity: 0.72;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.88);
+    }
+
+    12% {
+        opacity: 0.95;
+
+        transform:
+            translate(-50%, -50%)
+            scale(1.06);
+    }
+
+    21% {
+        opacity: 0.78;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.94);
+    }
+
+    34% {
+        opacity: 1;
+
+        transform:
+            translate(-50%, -50%)
+            scale(1.12);
+    }
+
+    39% {
+        opacity: 0.70;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.88);
+    }
+
+    53% {
+        opacity: 0.90;
+
+        transform:
+            translate(-50%, -50%)
+            scale(1.04);
+    }
+
+    68% {
+        opacity: 0.76;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.92);
+    }
+
+    82% {
+        opacity: 1;
+
+        transform:
+            translate(-50%, -50%)
+            scale(1.10);
+    }
+
+    100% {
+        opacity: 0.72;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.88);
+    }
+}
+
+/* =========================================================
+   TAXI REAR LIGHT + WET ROAD REFLECTION
+========================================================= */
+
+.taxi-light-layer {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 3;
+
+    pointer-events: none;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   REAR LIGHT GLOW
+========================================================= */
+
+.taxi-tail-glow {
+    position: absolute;
+
+    width: 55px;
+    height: 55px;
+
+    border-radius: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 70, 45, 0.72) 0%,
+            rgba(255, 45, 30, 0.42) 22%,
+            rgba(235, 30, 25, 0.20) 45%,
+            rgba(200, 20, 20, 0.07) 65%,
+            rgba(180, 0, 0, 0) 78%
+        );
+
+    filter: blur(2px);
+
+    opacity: 0.72;
+
+    will-change: transform, opacity;
+
+    animation:
+        tailLightGlow
+        var(--tail-speed)
+        ease-in-out
+        var(--tail-delay)
+        infinite;
+}
+
+
+/* =========================================================
+   RED LIGHT REFLECTION ON WET ROAD
+========================================================= */
+
+.taxi-road-reflection {
+    position: absolute;
+
+    width: 150px;
+    height: 85px;
+
+    border-radius: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background:
+        radial-gradient(
+            ellipse,
+            rgba(255, 55, 35, 0.30) 0%,
+            rgba(240, 35, 25, 0.18) 25%,
+            rgba(220, 25, 20, 0.08) 50%,
+            rgba(190, 20, 20, 0) 75%
+        );
+
+    filter: blur(6px);
+
+    opacity: 0.55;
+
+    mix-blend-mode: screen;
+
+    will-change: transform, opacity;
+
+    animation:
+        roadReflection
+        var(--reflection-speed)
+        ease-in-out
+        var(--reflection-delay)
+        infinite;
+}
+
+
+/* =========================================================
+   TAIL LIGHT BREATHING
+========================================================= */
+
+@keyframes tailLightGlow {
+
+    0%,
+    100% {
+        opacity: 0.68;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.92);
+    }
+
+    30% {
+        opacity: 0.84;
+
+        transform:
+            translate(-50%, -50%)
+            scale(1.04);
+    }
+
+    55% {
+        opacity: 0.74;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.96);
+    }
+
+    78% {
+        opacity: 0.88;
+
+        transform:
+            translate(-50%, -50%)
+            scale(1.07);
+    }
+}
+
+
+/* =========================================================
+   ROAD REFLECTION
+========================================================= */
+
+@keyframes roadReflection {
+
+    0%,
+    100% {
+        opacity: 0.42;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.90);
+    }
+
+    35% {
+        opacity: 0.58;
+
+        transform:
+            translate(-50%, -50%)
+            scale(1.04);
+    }
+
+    70% {
+        opacity: 0.48;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.96);
+    }
+}
+
+/* =========================================================
+   MOONLIGHT + CLOUD ATMOSPHERE
+========================================================= */
+
+.sky-atmosphere {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 2;
+
+    overflow: hidden;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   MOONLIGHT AURA
+========================================================= */
+
+.moonlight-aura {
+    position: absolute;
+
+    /*
+       Approximate moon position
+       in the original 1536 × 1024 image.
+    */
+    left: 48%;
+    top: 17%;
+
+    width: 230px;
+    height: 230px;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(210, 235, 255, 0.13) 0%,
+            rgba(180, 220, 255, 0.08) 25%,
+            rgba(150, 205, 255, 0.035) 48%,
+            rgba(120, 190, 255, 0) 72%
+        );
+
+    filter: blur(2px);
+
+    animation:
+        moonAtmosphere
+        12s
+        ease-in-out
+        infinite;
+}
+
+
+@keyframes moonAtmosphere {
+
+    0%,
+    100% {
+        opacity: 0.65;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.94);
+    }
+
+    50% {
+        opacity: 1;
+
+        transform:
+            translate(-50%, -50%)
+            scale(1.08);
+    }
+}
+
+
+/* =========================================================
+   CLOUDS
+========================================================= */
+
+.sky-cloud {
+    position: absolute;
+
+    height: 90px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            ellipse,
+            rgba(185, 210, 235, 0.10),
+            rgba(150, 180, 210, 0.045) 45%,
+            rgba(120, 150, 180, 0) 75%
+        );
+
+    filter: blur(10px);
+
+    opacity: 0.45;
+
+    will-change: transform;
+}
+
+
+/* Cloud 1 */
+
+.cloud-one {
+
+    width: 360px;
+
+    left: 15%;
+    top: 12%;
+
+    animation:
+        cloudDriftOne
+        28s
+        ease-in-out
+        infinite;
+}
+
+
+/* Cloud 2 */
+
+.cloud-two {
+
+    width: 430px;
+
+    left: 42%;
+    top: 7%;
+
+    opacity: 0.32;
+
+    animation:
+        cloudDriftTwo
+        34s
+        ease-in-out
+        infinite;
+}
+
+
+/* Cloud 3 */
+
+.cloud-three {
+
+    width: 300px;
+
+    left: 63%;
+    top: 18%;
+
+    opacity: 0.28;
+
+    animation:
+        cloudDriftThree
+        25s
+        ease-in-out
+        infinite;
+}
+
+
+/* =========================================================
+   CLOUD MOVEMENT
+========================================================= */
+
+@keyframes cloudDriftOne {
+
+    0%,
+    100% {
+        transform:
+            translate3d(-20px, 0, 0)
+            scale(1);
+    }
+
+    50% {
+        transform:
+            translate3d(30px, 5px, 0)
+            scale(1.04);
+    }
+}
+
+
+@keyframes cloudDriftTwo {
+
+    0%,
+    100% {
+        transform:
+            translate3d(20px, 0, 0)
+            scale(1.02);
+    }
+
+    50% {
+        transform:
+            translate3d(-35px, 8px, 0)
+            scale(0.98);
+    }
+}
+
+
+@keyframes cloudDriftThree {
+
+    0%,
+    100% {
+        transform:
+            translate3d(10px, 0, 0)
+            scale(1);
+    }
+
+    50% {
+        transform:
+            translate3d(-25px, 4px, 0)
+            scale(1.05);
+    }
+}
+
+/* =========================================================
+   REAL MOON + CLOUD OVERLAYS
+========================================================= */
+
+.moon-overlay,
+.clouds-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    pointer-events: none;
+    user-select: none;
+
+    z-index: 2;
+
+    will-change: transform;
+}
+
+
+/* ---------------------------------------------------------
+   REAL MOON
+--------------------------------------------------------- */
+
+.moon-overlay {
+    transform: translate3d(0, 0, 0);
+}
+
+
+/* ---------------------------------------------------------
+   REAL CLOUDS
+--------------------------------------------------------- */
+
+.clouds-overlay {
+    transform-origin: center top;
+
+    animation:
+        realCloudDrift 42s ease-in-out infinite;
+}
+
+
+/* =========================================================
+   MOON — EXTREMELY SLOW
+========================================================= */
+
+@keyframes moonDrift {
+
+    0%,
+    100% {
+        transform:
+            translate3d(0, 0, 0)
+            scale(1);
+    }
+
+    50% {
+        transform:
+            translate3d(4px, -1px, 0)
+            scale(1.008);
+    }
+}
+
+
+/* =========================================================
+   CLOUDS — SLOW DRIFT
+========================================================= */
+
+@keyframes realCloudDrift {
+
+    0% {
+        transform: translate3d(-35px, 0, 0);
+    }
+
+    25% {
+        transform: translate3d(-10px, 1px, 0);
+    }
+
+    50% {
+        transform: translate3d(25px, 0, 0);
+    }
+
+    75% {
+        transform: translate3d(5px, -1px, 0);
+    }
+
+    100% {
+        transform: translate3d(-35px, 0, 0);
+    }
+}
+
+/* =========================================================
+   WET ROAD — RAIN IMPACT RIPPLES
+========================================================= */
+
+.road-ripple-layer {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 3;
+
+    pointer-events: none;
+
+    overflow: hidden;
+}
+
+
+/* Individual water impact */
+
+.road-ripple {
+    position: absolute;
+
+    width: 3px;
+    height: 3px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(190, 220, 255, 0.30);
+
+    transform:
+        translate(-50%, -50%)
+        scale(0.15);
+
+    opacity: 0;
+
+    animation:
+        waterRipple
+        var(--ripple-duration)
+        ease-out
+        forwards;
+}
+
+
+/* Expanding water ring */
+
+.road-ripple::after {
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    width: 100%;
+    height: 100%;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(210, 235, 255, 0.18);
+
+    transform:
+        translate(-50%, -50%)
+        scale(1.5);
+}
+
+
+@keyframes waterRipple {
+
+    0% {
+        opacity: 0;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.15);
+    }
+
+    12% {
+        opacity: 0.65;
+    }
+
+    55% {
+        opacity: 0.30;
+
+        transform:
+            translate(-50%, -50%)
+            scale(2.8);
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translate(-50%, -50%)
+            scale(4.5);
+    }
+}
+
+/* =========================================================
+   HOMEPAGE ENTRANCE — FINAL POLISH
+========================================================= */
+
+/* Start with the entire scene slightly hidden */
+
+.home-page {
+    opacity: 0;
+
+    animation:
+        pageReveal 1.6s ease-out forwards;
+}
+
+
+/* Background gets a very subtle reveal */
+
+.home-background {
+    transform: scale(1.015);
+
+    animation:
+        backgroundSettle 2.2s ease-out forwards;
+}
+
+
+/* Foliage should not inherit the page entrance opacity
+   separately — it enters naturally with the scene. */
+
+
+/* ---------------------------------------------------------
+   HOMEPAGE CONTENT
+--------------------------------------------------------- */
+
+.home-content {
+    opacity: 0;
+
+    transform:
+        translateY(18px);
+
+    animation:
+        contentReveal 1s ease-out 0.65s forwards;
+}
+
+
+/* ---------------------------------------------------------
+   TITLE
+--------------------------------------------------------- */
+
+.home-content h1 {
+    opacity: 0;
+
+    transform:
+        translateY(12px);
+
+    animation:
+        titleReveal 0.9s ease-out 0.8s forwards;
+}
+
+
+/* ---------------------------------------------------------
+   SUBTITLE
+--------------------------------------------------------- */
+
+.home-content p {
+    opacity: 0;
+
+    transform:
+        translateY(10px);
+
+    animation:
+        subtitleReveal 0.8s ease-out 1.05s forwards;
+}
+
+
+/* ---------------------------------------------------------
+   START BUTTON
+--------------------------------------------------------- */
+
+#startExamBtn {
+    opacity: 0;
+
+    transform:
+        translateY(10px)
+        scale(0.96);
+
+    animation:
+        buttonReveal 0.8s ease-out 1.25s forwards;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes pageReveal {
+
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+
+@keyframes backgroundSettle {
+
+    0% {
+        transform: scale(1.015);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+@keyframes contentReveal {
+
+    0% {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes titleReveal {
+
+    0% {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes subtitleReveal {
+
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes buttonReveal {
+
+    0% {
+        opacity: 0;
+        transform:
+            translateY(10px)
+            scale(0.96);
+    }
+
+    100% {
+        opacity: 1;
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home-page,
+    .home-background,
+    .home-content,
+    .home-content h1,
+    .home-content p,
+    #startExamBtn {
+        animation: none;
+        transform: none;
+        opacity: 1;
+    }
+}
+
+/* =========================================================
+   MOBILE LANDING PAGE
+   The supplied portrait artwork is used only on small screens.
+   Its lighting and scenery are already composited, so the
+   desktop-only atmosphere layers are hidden to avoid misalignment.
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .home-content {
+        position: absolute;
+        top: 61%;
+        left: 5%;
+        right: 5%;
+    }
+
+    .home-content h1 {
+        font-size: clamp(2rem, 9vw, 3rem);
+        margin-bottom: 12px;
+        white-space: nowrap;
+    }
+
+    .home-content p {
+        font-size: clamp(0.9rem, 4vw, 1.15rem);
+        margin-bottom: 24px;
+    }
+
+    #startExamBtn {
+        padding: 15px 30px;
+        font-size: 0.9rem;
+    }
+
+    .scene-overlay,
+    .moon-overlay,
+    .clouds-overlay,
+    .left-foliage,
+    .right-foliage,
+    .lamp-glow-layer,
+    .taxi-light-layer,
+    .sky-atmosphere,
+    .road-ripple-layer,
+    .leaf-drop-layer {
+        display: none;
+    }
+
+    /* Keep the rain layer visible over the supplied artwork. */
+    #rainLayer {
+        display: block;
+        z-index: 5;
+    }
+}
