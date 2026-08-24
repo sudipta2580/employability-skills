@@ -1,0 +1,39 @@
+PART 9 — Interview Preparation, Digital Presence & Workplace Technology
+________________________________________
+
+352. A series of numbers is given. You need to fill a number in the blank by understanding the pattern of the series. Fill the number in the place of the question mark: 47 48 51 60 87 ?
+a. 152
+b. 168
+c. 172
+d. 144
+Correct Answer: B — 168
+Supporting statement: The correct answer given in the source is 168.
+353. A man can reach a certain place in 40 hours. If he reduces his speed by 1/15th, he goes 5 km less in that time. Find the total distance covered by him.
+a. 60
+b. 85
+c. 75
+d. 52
+Correct Answer: C — 75
+Supporting statement: The correct answer given in the source is 75 km.
+354. 3 is what percentage of 3000?
+a. 10%
+b. 5%
+c. 1%
+d. 0.1%
+Correct Answer: D — 0.1%
+Supporting statement: 3 is 0.1% of 3000.
+355. A man bought a lamp for Rs 100 and sold it for Rs 120. How much profit did he make? What is the profit percentage?
+a. Profit Rs 10; Profit percentage 40%
+b. Profit Rs 20; Profit percentage 20%
+c. Profit Rs 20; Profit percentage 10%
+d. Profit Rs. 20; profit percentage 2%
+Correct Answer: B — Profit Rs 20; Profit percentage 20%
+Supporting statement: The source gives the answer as B: Profit Rs 20; Profit percentage 20%.
+356. A man bought a lamp for Rs 100 and sold it for Rs. 120. What is the percentage of profit?
+a. 12%
+b. 20%
+c. 15%
+d. 10%
+Correct Answer: B — 20%
+Supporting statement: The source gives the answer as B — 20%.
+

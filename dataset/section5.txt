@@ -1,0 +1,435 @@
+PART 5 — Digital Literacy, Internet & MS Office
+________________________________________
+
+184. A series of numbers is given. You need to fill a number in the blank by understanding the pattern of the series. Fill the number in the place of the question mark: 47 48 51 60 87 ?
+a. 152
+b. 168
+c. 172
+d. 144
+Correct Answer: B — 168
+Supporting statement: The pattern is based on increasing differences: +1, +3, +9, +27, +81. Therefore, 87 + 81 = 168.
+185. The electronic form of formal written communication that can be sent through the internet to many people across the world is called --------
+a. email
+b. typing
+c. printing
+d. writing
+Correct Answer: A — email
+Supporting statement: Email is an electronic form of formal written communication that can be sent through the internet.
+186. The most effective way of formal communication is -------
+a. chatting
+b. tweeting
+c. typing
+d. email
+Correct Answer: D — email
+Supporting statement: Email is identified as an effective method of formal communication.
+187. CC in email means ----------.
+a. chair copy
+b. child copy
+c. carbon copy
+d. chart copy
+Correct Answer: C — carbon copy
+Supporting statement: CC stands for Carbon Copy in email communication.
+188. BCC in email means --------.
+a. blind chair copy
+b. blind child copy
+c. blind chart copy
+d. blind carbon copy
+Correct Answer: D — blind carbon copy
+Supporting statement: BCC stands for Blind Carbon Copy.
+189. When you send your resume through email, you are sending it as ----
+a. driver
+b. attachment
+c. marked text
+d. cookie advertisement
+Correct Answer: B — attachment
+Supporting statement: A resume sent through email is sent as an attachment.
+190. PowerPoint files have ----- extensions.
+a. .doc
+b. .xls
+c. .jpg
+d. .pptx
+Correct Answer: D — .pptx
+Supporting statement: PowerPoint presentation files use the .pptx extension.
+191. Shortcut keys Ctrl+C, Ctrl+V, Ctrl+S mean ------.
+a. save, cut, copy
+b. cut, save, copy
+c. copy, paste, save
+d. cut, copy, save
+Correct Answer: C — copy, paste, save
+Supporting statement: Ctrl+C copies, Ctrl+V pastes, and Ctrl+S saves.
+192. Pressing Esc in PowerPoint can --------.
+a. add a new slide
+b. start slide show
+c. end slide show
+d. create a new presentation
+Correct Answer: C — end slide show
+Supporting statement: Pressing the Esc key ends a PowerPoint slide show.
+193. To create a new presentation, choose --------
+a. Ctrl+C
+b. Ctrl+V
+c. Ctrl+B
+d. Ctrl+N
+Correct Answer: D — Ctrl+N
+Supporting statement: Ctrl+N is the shortcut for creating a new presentation.
+194. When we attempt to convert a Word file into a pdf, we call it ------.
+a. jpg
+b. doc
+c. data conversion
+d. text
+Correct Answer: C — data conversion
+Supporting statement: Converting a Word file into PDF is referred to as data conversion in the source.
+195. The most compatible format for saving images is ------.
+a. Pdf
+b. JPG
+c. xls
+d. doc
+Correct Answer: B — JPG
+Supporting statement: JPG is identified as the most compatible format for saving images.
+196. Excel is used to -----------.
+a. save and share documents of all sizes
+b. create typed document files
+c. create spreadsheet with various functions
+d. create presentations for a wide range of fields
+Correct Answer: C — create spreadsheet with various functions
+Supporting statement: Excel is used to create spreadsheets with various functions.
+197. Choose the correct order to convert a Word file into a pdf online.
+i. Download the file when converted
+ii. Upload the Word file in the prompt on clicking the site online.
+iii. Select the internet site to convert Word files into pdf.
+iv. Choose a Word file to be converted into a pdf.
+a. i, ii, iii, iv
+b. iv, iii, ii, i
+c. i, iii, iv, ii
+d. ii, iv, ii, i
+Correct Answer: B — iv, iii, ii, i
+Supporting statement: The correct sequence is to choose the Word file, select the conversion site, upload the file, and download the converted PDF.
+198. JPG means --------.
+a. Junior Photography Group
+b. Joint Photo Group
+c. Joint Photographic Group
+d. Junior Photographic Group
+Correct Answer: C — Joint Photographic Group
+Supporting statement: JPG is given as Joint Photographic Group in the source.
+199. SVG file means ---------.
+a. Scalable Venn Graphics file
+b. Senior Vector Graphics
+c. Scalable Venn Glitz
+d. Scalable Vector Graphics
+Correct Answer: D — Scalable Vector Graphics
+Supporting statement: SVG stands for Scalable Vector Graphics.
+200. Participants in live seminars and discussions can -----when it is enabled.
+a. information
+b. view
+c. interact
+d. listen
+Correct Answer: C — interact
+Supporting statement: Participants can interact during live seminars and discussions when the feature is enabled.
+201. Wi-Fi stands for --------- wireless signal.
+a. Wireless Fidelity
+b. Wireless Finish
+c. Wireless Filament
+d. Wireless Firmament
+Correct Answer: A — Wireless Fidelity
+Supporting statement: Wi-Fi is given as Wireless Fidelity.
+202. ----- is a wireless technology standard used for exchanging data between fixed and mobile devices over short distances.
+a. Wi-Fi
+b. webcasting
+c. Bluetooth
+d. email
+Correct Answer: C — Bluetooth
+Supporting statement: Bluetooth is a wireless technology standard for exchanging data over short distances.
+203. When we share photos and videos from our Android smartphones to the computer to see them on a larger screen we are --------.
+a. telecasting
+b. screen mirroring
+c. zooming
+d. media zooming
+Correct Answer: B — screen mirroring
+Supporting statement: Sharing smartphone content to a computer for viewing on a larger screen is called screen mirroring.
+204. A ------- is a computer that provides data to other computers.
+a. smartphone
+b. laptop
+c. modem
+d. Server
+Correct Answer: D — Server
+Supporting statement: A server is a computer that provides data to other computers.
+205. Applications and services offered over the internet are called ------.
+a. data
+b. server
+c. online
+d. cloud computing
+Correct Answer: D — cloud computing
+Supporting statement: Applications and services offered over the internet are referred to as cloud computing.
+206. The image of the cloud is often used to refer to --------.
+a. internet
+b. server
+c. data
+d. text
+Correct Answer: A — internet
+Supporting statement: The cloud image is often used to represent the internet.
+207. To retrieve photos and videos from Facebook, we need to have a ----.
+a. personal server
+b. device with internet connection
+c. hard disk
+d. printer
+Correct Answer: B — device with internet connection
+Supporting statement: An internet-connected device is required to retrieve photos and videos from Facebook.
+208. What do we need to access photos, videos, documents shared on Facebook, Gmail?
+a. computer
+b. smartphone
+c. computer or smartphone with internet connection
+d. server
+Correct Answer: C — computer or smartphone with internet connection
+Supporting statement: Accessing shared content on Facebook and Gmail requires a computer or smartphone with an internet connection.
+209. Siri and Alexa are called______.
+a. machines
+b. smart assistant’s
+c. predictors
+d. recorder
+Correct Answer: B — smart assistants
+Supporting statement: Siri and Alexa are examples of smart assistants.
+210. Everything about a person on the internet like profile on Facebook, Twitter and Instagram is called…..
+a. networking
+b. online profile or digital footprint
+c. internet
+d. social media
+Correct Answer: B — online profile or digital footprint
+Supporting statement: A person's information and profiles on the internet form an online profile or digital footprint.
+211. Identify the professional networking platform from the given options.
+a. Facebook
+b. snapchat
+c. LinkedIn
+d. Whatsapp
+Correct Answer: C — LinkedIn
+Supporting statement: LinkedIn is a professional networking platform.
+212. Which one is a search engine?
+a. Flicker
+b. Hotmail
+c. Google
+d. Facebook
+Correct Answer: C — Google
+Supporting statement: Google is identified as a search engine.
+213. Which tool in MS Office is used for preparation of presentations?
+a. MS Word
+b. MS Power Point
+c. MS Excel
+d. MS Access
+Correct Answer: B — MS Power Point
+Supporting statement: MS PowerPoint is the MS Office tool used to prepare presentations.
+214. What is the command to invoke power point from command line?
+a. Power point
+b. Power
+c. Point
+d. MS ppt
+Correct Answer: A — Power point
+Supporting statement: The source identifies “Power point” as the command to invoke PowerPoint from the command line.
+215. What is the default extension for a presentation prepared in Powerpoint in MS Office version 2010?
+a. .ppt
+b. .doc
+c. .xls
+d. .pptx
+Correct Answer: D — .pptx
+Supporting statement: The default PowerPoint presentation extension is .pptx.
+216. What is transition in Power point presentations?
+a. time taken to appear objects
+b. The movement of objects in the slide
+c. The movement of slide one by one
+d. Time taken by the objects to change
+Correct Answer: C — The movement of slide one by one
+Supporting statement: A transition refers to the movement from one slide to another.
+217. Which menu helps automatic transition time to slides?
+a. Transition-time
+b. Transition-preview
+c. Transition-slot
+d. Transition-rehearsal
+Correct Answer: A — Transition-time
+Supporting statement: The source identifies Transition-time as the menu for automatic transition timing.
+218. What will not be displayed in the slide during presentation?
+a. Slide heading
+b. Slide nos.
+c. Speaker's Note
+d. Objects in the slide
+Correct Answer: C — Speaker's Note
+Supporting statement: Speaker's Notes are not displayed on the slide during the presentation.
+219. Which key in the keyboard will end the slide show at any time?
+a. Ctrl key
+b. Alt key
+c. Esc key
+d. Shift key
+Correct Answer: C — Esc key
+Supporting statement: The Esc key ends a PowerPoint slide show.
+220. What is the shortcut key to create Power Point presentation?
+a. Ctrl+C
+b. Ctrl+X
+c. Ctrl+V
+d. Ctrl+M
+Correct Answer: D — Ctrl+M
+Supporting statement: Ctrl+M is the shortcut given in the source for creating a PowerPoint presentation.
+221. Which function key start the slide show?
+a. F5
+b. F10
+c. F1
+d. F7
+Correct Answer: A — F5
+Supporting statement: F5 starts the PowerPoint slide show.
+222. Which option helps you view the slides in the presentation mode
+a. Reading view
+b. Slide show view
+c. Slide sorter view
+d. Normal layout view
+Correct Answer: B — Slide show view
+Supporting statement: Slide Show view displays the slides in presentation mode.
+223. What is the full form of "KISS" in Power point presentation?
+a. Keep Information Small and simple
+b. Keep Information short and simple
+c. Keep Information Skill Straight
+d. Keep Information Saved and Simple
+Correct Answer: B — Keep Information short and simple
+Supporting statement: KISS is given as “Keep Information short and simple.”
+224. PowerPoint NOT allow us to……..
+a. combine text
+b. add graphics
+c. add multimedia content
+d. do calculation work
+Correct Answer: D — do calculation work
+Supporting statement: PowerPoint allows text, graphics and multimedia content but is not intended for calculation work.
+225. The conversion of computer data from one format to another is called………..
+a. pastinng
+b. copying
+c. cutting
+d. conversion
+Correct Answer: D — conversion
+Supporting statement: Converting computer data from one format to another is called conversion.
+226. Which one is the widely used file type to create typed documents?
+a. ppt
+b. jpg
+c. doc
+d. xls
+Correct Answer: C — doc
+Supporting statement: DOC is identified as a widely used file type for typed documents.
+227. What is called a media presentation shared over the Internet?
+a. Live media
+b. Live telecast
+c. Webcast
+d. seminar
+Correct Answer: C — Webcast
+Supporting statement: A media presentation shared over the internet is called a webcast.
+228. What is the standard way in which computers connected wireless?
+a. Wi-Fi
+b. WAN
+c. LAN
+d. ISP
+Correct Answer: A — Wi-Fi
+Supporting statement: Wi-Fi is identified as the standard method for wireless computer connectivity.
+229. Which wireless technology standards used for exchanging data between fixed and mobile devices over short distance?
+a. Router
+b. Bluetooth
+c. Pendrive
+d. CD/DVD
+Correct Answer: B — Bluetooth
+Supporting statement: Bluetooth enables data exchange between fixed and mobile devices over short distances.
+230. Which app is a widely used for screen casting from your mobile phone?
+a. Whatsapp
+b. Facebook
+c. Webcast
+d. Mobizen
+Correct Answer: D — Mobizen
+Supporting statement: Mobizen is identified as an app used for screen casting from a mobile phone.
+231. A computer that provides data to other computers is called…….
+a. Super computer
+b. Processor
+c. Server
+d. Search engine
+Correct Answer: C — Server
+Supporting statement: A server is a computer that provides data to other computers.
+232. Delivery of different services through the internet like data storage, server, database, networking is called……….
+a. Cloud computing
+b. Email
+c. Message
+d. Bluetooth
+Correct Answer: A — Cloud computing
+Supporting statement: Cloud computing delivers services such as data storage, servers, databases and networking through the internet.
+233. ____is a file storage and synchronization service of cloud computing developed by Google.
+a. Internet Explorer
+b. Google Drive
+c. Netflix
+d. Hard disc
+Correct Answer: B — Google Drive
+Supporting statement: Google Drive is identified as Google's file storage and synchronization service.
+234. When we attempt to convert a word file into pdf, we call it…
+a. jpg
+b. doc
+c. data conversion
+d. copy
+Correct Answer: C — data conversion
+Supporting statement: Converting a Word file into PDF is referred to as data conversion in the source.
+235. The most compatible format for saving images is………..
+a. pdf
+b. doc
+c. xls
+d. jpg
+Correct Answer: D — jpg
+Supporting statement: JPG is identified as the most compatible format for saving images.
+236. A secure Wi-Fi is one……
+a. that allows every one to connect.
+b. open to the public.
+c. has a password to login.
+d. open by landline.
+Correct Answer: C — has a password to login
+Supporting statement: A Wi-Fi network secured with a password restricts unauthorized access.
+237. When we share photos and videos from our Android smartphones to the computer to see them in a larger
+a. telecasting
+b. screen mirroring
+c. zooming
+d. media zooming
+Correct Answer: B — screen mirroring
+Supporting statement: Displaying smartphone photos and videos on a computer's larger screen is called screen mirroring.
+238. The image of the cloud is often used to refer to…..
+a. data
+b. server
+c. internet
+d. LAN
+Correct Answer: A — data
+Supporting statement: The source identifies data as the answer for this version of the cloud-image question.
+239. Name the app that stand out in terms of usability and reliability in language translation.
+a. Facebook
+b. Whatsapp
+c. Skype
+d. Jibbigo
+Correct Answer: D — Jibbigo
+Supporting statement: Jibbigo is identified as the language translation app in the source.
+240. Alexa, Cortana, Einstein, Google, Siri and Watson are in the category of……….
+a. Musical instruments
+b. voice recognition devices
+c. Voice recorders
+d. translation devices
+Correct Answer: B — voice recognition devices
+Supporting statement: Alexa, Cortana, Google, Siri and Watson are categorized as voice recognition devices in the source.
+241. Full form of GPS is……….
+a. Glob position system
+b. Great Polar system
+c. Global positioning System
+d. Global planning System
+Correct Answer: C — Global Positioning System
+Supporting statement: GPS stands for Global Positioning System.
+242. We use Google maps to follow_____ to reach a place.
+a. destination
+b. distance
+c. demark
+d. direction
+Correct Answer: D — direction
+Supporting statement: Google Maps provides directions to help us reach a place.
+243. When we want to type using our voice, we are using
+a. voice of Google
+b. voice recognition feature
+c. voicing technique
+d. voice recorder
+Correct Answer: B — voice recognition feature
+Supporting statement: Typing through spoken input uses a voice recognition feature.
+244. The ability of a computer or machine to mimic the capabilities of the human mind is called……..
+a. artificial intelligence
+b. intellect
+c. artificial performer
+d. natural intelligence
+Correct Answer: A — artificial intelligence
+Supporting statement: Artificial intelligence refers to the ability of computers or machines to mimic capabilities of the human mind.
+________________________________________
